@@ -53,12 +53,6 @@ const Header = () => {
               {t.nav.about}
             </button>
             <button
-              onClick={() => scrollToSection('experience')}
-              className="text-sm font-medium hover:opacity-60 transition-opacity"
-            >
-              {t.nav.experience}
-            </button>
-            <button
               onClick={() => scrollToSection('contact')}
               className="text-sm font-medium hover:opacity-60 transition-opacity"
             >

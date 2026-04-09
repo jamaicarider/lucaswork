@@ -7,7 +7,6 @@ export const translations = {
     nav: {
       work: 'Work',
       about: 'About',
-      experience: 'Experience',
       contact: 'Contact',
       translate: 'Translate PT-BR'
     },
@@ -23,79 +22,39 @@ export const translations = {
       title: 'Selected Projects',
       items: [
         {
-          name: 'SkyBlue Viagens',
-          description: 'Built a scalable front-end using React, TypeScript, and MUI. Led UI/UX decisions aligned with brand direction. Delivered production-ready application via Vercel.'
+          name: 'Champion Horse',
+          description: 'Clothing brand with complete brand identity, e-commerce website, and original illustrations. Western-inspired streetwear aesthetic.',
+          image: 'https://images.unsplash.com/photo-1678721938524-1a3ee398de2a',
+          link: 'https://championhorse.com.br',
+          year: '2024 — Present'
         },
         {
-          name: 'BC Coworking',
-          description: 'Designed and developed a fully responsive platform. Improved usability and navigation across devices.'
+          name: 'Trama',
+          description: 'Premium knitwear brand specializing in timeless, exclusive pieces. Led creative direction for product and packaging design.',
+          image: 'https://images.unsplash.com/photo-1705201968175-6d9b2ecf23c0',
+          link: 'https://tramabr.com.br',
+          year: '2023'
         },
         {
-          name: 'Descomplica Medicina',
-          description: 'Developed the platform from scratch. Refactored architecture for scalability and maintainability.'
+          name: 'Beatnik Sons',
+          description: 'High-end leather goods brand. Designed and developed web interfaces, created digital campaigns and brand assets.',
+          image: 'https://images.unsplash.com/photo-1622560480605-d83c853bc5c3',
+          link: 'https://beatniksons.com.br',
+          year: '2022 — 2023'
         },
         {
-          name: 'Gasoline Speed Shop',
-          description: 'Designed and optimized e-commerce experience. Focused on conversion strategy and user journey improvements.'
-        }
-      ]
-    },
-    experience: {
-      title: 'Experience',
-      items: [
-        {
-          role: 'Creative Developer & Product Designer',
-          company: 'Projects',
-          period: '2025 — Present',
-          description: []
+          name: 'Jovem Dionísio',
+          description: 'Visual identity and artistic direction for the band\'s debut LP. Developed concept storytelling and album artwork.',
+          image: 'https://images.unsplash.com/photo-1512608121467-72931bf816c0',
+          link: '#',
+          year: '2024'
         },
         {
-          role: 'Mid-Level Art Director & Motion Designer',
-          company: 'OUTCAST Agency',
-          period: '2024',
-          description: [
-            'Created digital campaigns for food and lifestyle brands',
-            'Produced high-performing video and social media content',
-            'Delivered creative assets for product launches and events'
-          ]
-        },
-        {
-          role: 'Creative Director / Product',
-          company: 'Trama',
-          period: '2023',
-          description: [
-            'Led end-to-end creative direction for product and packaging',
-            'Built strategic visual identities aligned with positioning',
-            'Translated business goals into design execution'
-          ]
-        },
-        {
-          role: 'Junior Art Director',
-          company: 'WPN Agency',
-          period: '2022 – 2023',
-          description: [
-            'Worked with global brands including Kibon and Ben & Jerry\'s',
-            'Designed recurring campaign assets and digital experiences',
-            'Contributed to performance-driven creative decisions'
-          ]
-        },
-        {
-          role: 'Designer (Art Direction)',
-          company: 'Jovem Dionísio',
-          period: '2024',
-          description: [
-            'Created the visual identity for the band\'s debut LP',
-            'Developed artistic direction and concept storytelling'
-          ]
-        },
-        {
-          role: 'Designer & Web',
-          company: 'BeatnikSons / TORÓ',
-          period: '2022 – 2023',
-          description: [
-            'Designed and coded web interfaces (HTML/CSS)',
-            'Created digital campaigns and brand assets'
-          ]
+          name: 'WPN Agency',
+          description: 'Creative campaigns for global brands including Kibon and Ben & Jerry\'s. Art direction and performance-driven design.',
+          image: 'https://images.unsplash.com/photo-1726594699522-d7c2f5459f52',
+          link: '#',
+          year: '2022 — 2023'
         }
       ]
     },
@@ -108,7 +67,6 @@ export const translations = {
     nav: {
       work: 'Trabalhos',
       about: 'Sobre',
-      experience: 'Experiência',
       contact: 'Contato',
       translate: 'Translate EN'
     },
@@ -124,79 +82,39 @@ export const translations = {
       title: 'Projetos Selecionados',
       items: [
         {
-          name: 'SkyBlue Viagens',
-          description: 'Construí um front-end escalável usando React, TypeScript e MUI. Liderei decisões de UI/UX alinhadas com a direção da marca. Entreguei aplicação pronta para produção via Vercel.'
+          name: 'Champion Horse',
+          description: 'Marca de roupas com identidade de marca completa, site e-commerce e ilustrações originais. Estética streetwear inspirada no western.',
+          image: 'https://images.unsplash.com/photo-1678721938524-1a3ee398de2a',
+          link: 'https://championhorse.com.br',
+          year: '2024 — Presente'
         },
         {
-          name: 'BC Coworking',
-          description: 'Projetei e desenvolvi uma plataforma totalmente responsiva. Melhorei a usabilidade e navegação em todos os dispositivos.'
+          name: 'Trama',
+          description: 'Marca premium de tricô especializada em peças atemporais e exclusivas. Liderei direção criativa para produto e embalagem.',
+          image: 'https://images.unsplash.com/photo-1705201968175-6d9b2ecf23c0',
+          link: 'https://tramabr.com.br',
+          year: '2023'
         },
         {
-          name: 'Descomplica Medicina',
-          description: 'Desenvolvi a plataforma do zero. Refatorei a arquitetura para escalabilidade e manutenibilidade.'
+          name: 'Beatnik Sons',
+          description: 'Marca high-end de artigos em couro. Projetei e desenvolvi interfaces web, criei campanhas digitais e assets de marca.',
+          image: 'https://images.unsplash.com/photo-1622560480605-d83c853bc5c3',
+          link: 'https://beatniksons.com.br',
+          year: '2022 — 2023'
         },
         {
-          name: 'Gasoline Speed Shop',
-          description: 'Projetei e otimizei a experiência de e-commerce. Foco em estratégia de conversão e melhorias na jornada do usuário.'
-        }
-      ]
-    },
-    experience: {
-      title: 'Experiência',
-      items: [
-        {
-          role: 'Desenvolvedor Criativo & Designer de Produto',
-          company: 'Projetos',
-          period: '2025 — Presente',
-          description: []
+          name: 'Jovem Dionísio',
+          description: 'Identidade visual e direção artística para o LP de estreia da banda. Desenvolvi narrativa conceitual e arte do álbum.',
+          image: 'https://images.unsplash.com/photo-1512608121467-72931bf816c0',
+          link: '#',
+          year: '2024'
         },
         {
-          role: 'Diretor de Arte & Motion Designer Pleno',
-          company: 'OUTCAST Agency',
-          period: '2024',
-          description: [
-            'Criei campanhas digitais para marcas de alimentação e lifestyle',
-            'Produzi conteúdo de vídeo e redes sociais de alto desempenho',
-            'Entreguei assets criativos para lançamentos de produtos e eventos'
-          ]
-        },
-        {
-          role: 'Diretor Criativo / Produto',
-          company: 'Trama',
-          period: '2023',
-          description: [
-            'Liderei direção criativa end-to-end para produto e embalagem',
-            'Construí identidades visuais estratégicas alinhadas com posicionamento',
-            'Traduzi objetivos de negócio em execução de design'
-          ]
-        },
-        {
-          role: 'Diretor de Arte Júnior',
-          company: 'WPN Agency',
-          period: '2022 – 2023',
-          description: [
-            'Trabalhei com marcas globais incluindo Kibon e Ben & Jerry\'s',
-            'Projetei assets de campanha recorrentes e experiências digitais',
-            'Contribuí para decisões criativas orientadas por performance'
-          ]
-        },
-        {
-          role: 'Designer (Direção de Arte)',
-          company: 'Jovem Dionísio',
-          period: '2024',
-          description: [
-            'Criei a identidade visual para o LP de estreia da banda',
-            'Desenvolvi direção artística e narrativa conceitual'
-          ]
-        },
-        {
-          role: 'Designer & Web',
-          company: 'BeatnikSons / TORÓ',
-          period: '2022 – 2023',
-          description: [
-            'Projetei e codifiquei interfaces web (HTML/CSS)',
-            'Criei campanhas digitais e assets de marca'
-          ]
+          name: 'WPN Agency',
+          description: 'Campanhas criativas para marcas globais incluindo Kibon e Ben & Jerry\'s. Direção de arte e design orientado por performance.',
+          image: 'https://images.unsplash.com/photo-1726594699522-d7c2f5459f52',
+          link: '#',
+          year: '2022 — 2023'
         }
       ]
     },
