@@ -126,29 +126,26 @@ const ProjectCard = ({ project, index }) => {
             <ExternalLink className="h-5 w-5 md:h-6 md:w-6 text-black" />
           </a>
         )}
-
-        {/* Year Badge */}
-        <div className="absolute bottom-4 md:bottom-6 left-4 md:left-6 bg-white px-3 md:px-4 py-1.5 md:py-2 text-xs md:text-sm font-medium z-20">
-          {project.year}
-        </div>
       </div>
 
       {/* Content */}
       <div className="max-w-4xl mx-auto px-4 md:px-6">
-        <h3 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-2 md:mb-4 text-white">
-          {project.name}
-        </h3>
+        <div className="flex items-baseline gap-3 mb-2 md:mb-4">
+          <h3 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white">
+            {project.name}
+          </h3>
+          <span className="text-sm md:text-base text-gray-500">{project.year}</span>
+        </div>
         <p className="text-lg md:text-xl text-gray-400 mb-4 md:mb-6">
           {project.description}
         </p>
         
-        {/* Details with bullet points */}
+        {/* Details without bullet points */}
         {project.details && project.details.length > 0 && (
           <ul className="space-y-2 md:space-y-3">
             {project.details.map((detail, idx) => (
-              <li key={idx} className="flex items-start gap-3 text-gray-300 text-base md:text-lg">
-                <span className="inline-block w-1.5 h-1.5 bg-white rounded-full mt-2 flex-shrink-0" />
-                <span>{detail}</span>
+              <li key={idx} className="text-gray-300 text-base md:text-lg">
+                {detail}
               </li>
             ))}
           </ul>
