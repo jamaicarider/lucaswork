@@ -24,6 +24,12 @@ export const translations = {
         {
           name: 'Champion Horse',
           description: 'Clothing brand with complete brand identity, e-commerce website, and original illustrations. Western-inspired streetwear aesthetic.',
+          details: [
+            'Complete brand creation from concept to execution',
+            'E-commerce website development and design',
+            'Original illustration and graphic design',
+            'Western-inspired streetwear aesthetic direction'
+          ],
           images: [
             'https://drive.google.com/thumbnail?id=1d0rK8U1cBq5gbOc8D_PiEUlECH--_iqt&sz=w2000',
             'https://drive.google.com/thumbnail?id=1m5HnKjH_A55MZrkYV06evaOXQW0VGN_J&sz=w2000',
@@ -35,7 +41,12 @@ export const translations = {
         },
         {
           name: 'Trama',
-          description: 'Premium knitwear brand specializing in timeless, exclusive pieces. Led creative direction for product and packaging design.',
+          description: 'Creative Director / Product',
+          details: [
+            'Led creative direction for product and packaging development',
+            'Built strategic visual identity aligned with product positioning',
+            'Directed concept through execution with multidisciplinary team'
+          ],
           images: [
             'https://drive.google.com/thumbnail?id=1lczEb5QFA1KNSANsq8ajeaALpjo37Ch4&sz=w2000',
             'https://drive.google.com/thumbnail?id=17jqeH58KKgqoaX5ldDhHLkENjOhKy-kU&sz=w2000',
@@ -45,8 +56,13 @@ export const translations = {
           year: '2023'
         },
         {
-          name: 'Beatnik Sons',
-          description: 'High-end leather goods brand. Designed and developed web interfaces, created digital campaigns and brand assets.',
+          name: 'Beatnik Sons / TORÓ',
+          description: 'Designer & Web',
+          details: [
+            'Created web layouts and interfaces (HTML/CSS)',
+            'Developed digital campaigns and social media content',
+            'Built visual identity for product lines'
+          ],
           images: [
             'https://drive.google.com/thumbnail?id=1x1GvbWrdOUXzzfsTYlvAFNLyqdzcTAGf&sz=w2000',
             'https://drive.google.com/thumbnail?id=1tS4EdbbqEyRsZOZxVAy2qmBF5nxsZuDL&sz=w2000',
@@ -60,7 +76,12 @@ export const translations = {
         },
         {
           name: 'Jovem Dionísio',
-          description: 'Visual identity and artistic direction for the band\'s debut LP. Developed concept storytelling and album artwork.',
+          description: 'Designer / Art Direction',
+          details: [
+            'Created visual identity for the band\'s debut LP',
+            'Developed artistic direction and concept storytelling',
+            'Collaborated with multidisciplinary creative team'
+          ],
           images: [
             'https://drive.google.com/thumbnail?id=1Xg8jtt8esnxUK852A-g0jKyTCH4MvBV2&sz=w2000',
             'https://drive.google.com/thumbnail?id=1y2Rjt8kjfb8AMtQNOltBKI7daaFq5yz7&sz=w2000',
@@ -71,7 +92,12 @@ export const translations = {
         },
         {
           name: 'WPN Agency',
-          description: 'Creative campaigns for global brands including Kibon and Ben & Jerry\'s. Art direction and performance-driven design.',
+          description: 'Junior Art Director',
+          details: [
+            'Worked with global brands including Kibon, Ben & Jerry\'s, and Zorba',
+            'Created monthly campaigns and digital assets',
+            'Strategic participation in meetings and performance analysis'
+          ],
           images: [
             'https://drive.google.com/thumbnail?id=1bNxKn1o6uLXlMdXNoY_Ts7r-6EpBEt_d&sz=w2000',
             'https://drive.google.com/thumbnail?id=1bMENXsW_gAnTvRxvmAe0Mh78kTJRHRTm&sz=w2000',
@@ -107,7 +133,13 @@ export const translations = {
       items: [
         {
           name: 'Champion Horse',
-          description: 'Marca de roupas com identidade de marca completa, site e-commerce e ilustrações originais. Estética streetwear inspirada no western.',
+          description: 'Marca de roupas com identidade de marca completa, site e-commerce e ilustrações originais.',
+          details: [
+            'Criação completa da marca do conceito à execução',
+            'Desenvolvimento e design do site e-commerce',
+            'Ilustração original e design gráfico',
+            'Direção estética streetwear inspirada no western'
+          ],
           images: [
             'https://drive.google.com/thumbnail?id=1d0rK8U1cBq5gbOc8D_PiEUlECH--_iqt&sz=w2000',
             'https://drive.google.com/thumbnail?id=1m5HnKjH_A55MZrkYV06evaOXQW0VGN_J&sz=w2000',
@@ -119,7 +151,12 @@ export const translations = {
         },
         {
           name: 'Trama',
-          description: 'Marca premium de tricô especializada em peças atemporais e exclusivas. Liderei direção criativa para produto e embalagem.',
+          description: 'Diretor Criativo / Produto',
+          details: [
+            'Liderança criativa no desenvolvimento de embalagens',
+            'Construção de identidade visual alinhada ao produto',
+            'Direção do conceito até execução'
+          ],
           images: [
             'https://drive.google.com/thumbnail?id=1lczEb5QFA1KNSANsq8ajeaALpjo37Ch4&sz=w2000',
             'https://drive.google.com/thumbnail?id=17jqeH58KKgqoaX5ldDhHLkENjOhKy-kU&sz=w2000',
@@ -129,8 +166,13 @@ export const translations = {
           year: '2023'
         },
         {
-          name: 'Beatnik Sons',
-          description: 'Marca high-end de artigos em couro. Projetei e desenvolvi interfaces web, criei campanhas digitais e assets de marca.',
+          name: 'BeatnikSons / TORÓ',
+          description: 'Designer & Web',
+          details: [
+            'Criação de layouts web (HTML/CSS)',
+            'Campanhas digitais e redes sociais',
+            'Desenvolvimento de identidade visual de produtos'
+          ],
           images: [
             'https://drive.google.com/thumbnail?id=1x1GvbWrdOUXzzfsTYlvAFNLyqdzcTAGf&sz=w2000',
             'https://drive.google.com/thumbnail?id=1tS4EdbbqEyRsZOZxVAy2qmBF5nxsZuDL&sz=w2000',
@@ -144,7 +186,12 @@ export const translations = {
         },
         {
           name: 'Jovem Dionísio',
-          description: 'Identidade visual e direção artística para o LP de estreia da banda. Desenvolvi narrativa conceitual e arte do álbum.',
+          description: 'Designer / Direção de Arte',
+          details: [
+            'Criação da identidade visual do primeiro LP',
+            'Desenvolvimento conceitual e artístico do projeto',
+            'Colaboração com equipe criativa multidisciplinar'
+          ],
           images: [
             'https://drive.google.com/thumbnail?id=1Xg8jtt8esnxUK852A-g0jKyTCH4MvBV2&sz=w2000',
             'https://drive.google.com/thumbnail?id=1y2Rjt8kjfb8AMtQNOltBKI7daaFq5yz7&sz=w2000',
@@ -155,7 +202,12 @@ export const translations = {
         },
         {
           name: 'WPN Agency',
-          description: 'Campanhas criativas para marcas globais incluindo Kibon e Ben & Jerry\'s. Direção de arte e design orientado por performance.',
+          description: 'Diretor de Arte Jr',
+          details: [
+            'Atendimento a marcas como Kibon, Ben & Jerry\'s e Zorba',
+            'Criação de campanhas mensais e peças digitais',
+            'Participação estratégica em reuniões e análise de performance'
+          ],
           images: [
             'https://drive.google.com/thumbnail?id=1bNxKn1o6uLXlMdXNoY_Ts7r-6EpBEt_d&sz=w2000',
             'https://drive.google.com/thumbnail?id=1bMENXsW_gAnTvRxvmAe0Mh78kTJRHRTm&sz=w2000',
