@@ -10,7 +10,7 @@ const About = () => {
   const isInView = useInView(ref, { once: true, margin: '-100px' });
 
   return (
-    <section id="about" className="py-32 px-6 lg:px-12 bg-gray-50">
+    <section id="about" className="py-32 px-6 lg:px-12 bg-black">
       <div className="max-w-7xl mx-auto">
         <div ref={ref} className="grid md:grid-cols-2 gap-16 items-center">
           <motion.div
@@ -18,8 +18,8 @@ const About = () => {
             animate={isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: -30 }}
             transition={{ duration: 0.6 }}
           >
-            <h2 className="text-4xl md:text-5xl font-bold mb-6">{t.about.title}</h2>
-            <p className="text-lg text-gray-600 leading-relaxed">
+            <h2 className="text-4xl md:text-5xl font-bold mb-6 text-white">{t.about.title}</h2>
+            <p className="text-lg text-gray-300 leading-relaxed">
               {t.about.text}
             </p>
           </motion.div>
@@ -28,11 +28,13 @@ const About = () => {
             initial={{ opacity: 0, x: 30 }}
             animate={isInView ? { opacity: 1, x: 0 } : { opacity: 0, x: 30 }}
             transition={{ duration: 0.6, delay: 0.2 }}
-            className="relative aspect-square bg-gradient-to-br from-gray-200 to-gray-300 rounded-sm overflow-hidden"
+            className="relative aspect-square overflow-hidden"
           >
-            <div className="absolute inset-0 flex items-center justify-center">
-              <div className="w-48 h-48 border-2 border-black/10 rounded-full" />
-            </div>
+            <img
+              src="https://drive.google.com/thumbnail?id=1yG__9K0GN9h4aCI6IRfGro5kLFGIGoaV&sz=w2000"
+              alt="Lucas"
+              className="w-full h-full object-cover"
+            />
           </motion.div>
         </div>
       </div>

@@ -12,7 +12,7 @@ const Footer = () => {
   ];
 
   return (
-    <footer id="contact" className="py-20 px-6 lg:px-12 border-t border-black/10">
+    <footer id="contact" className="py-20 px-6 lg:px-12 border-t border-white/10 bg-black">
       <div className="max-w-7xl mx-auto">
         <div className="grid md:grid-cols-2 gap-12 mb-12">
           {/* Contact */}
@@ -21,11 +21,11 @@ const Footer = () => {
               Get in Touch
             </h3>
             <a
-              href={`mailto:${t.footer.email}`}
-              className="text-2xl md:text-3xl font-bold hover:opacity-60 transition-opacity inline-flex items-center gap-2"
+              href="mailto:graficolucascontato@gmail.com"
+              className="text-2xl md:text-3xl font-bold text-white hover:opacity-60 transition-opacity inline-flex items-center gap-2"
             >
               <Mail className="h-6 w-6" />
-              {t.footer.email}
+              graficolucascontato@gmail.com
             </a>
           </div>
 
@@ -41,7 +41,7 @@ const Footer = () => {
                   href={social.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:opacity-60 transition-opacity"
+                  className="text-white hover:opacity-60 transition-opacity"
                   aria-label={social.label}
                 >
                   <social.icon className="h-6 w-6" />
@@ -52,11 +52,11 @@ const Footer = () => {
         </div>
 
         {/* Bottom */}
-        <div className="pt-8 border-t border-black/10 flex flex-col md:flex-row justify-between items-center gap-4">
+        <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-gray-500">{t.footer.rights}</p>
           <button
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-            className="text-sm font-medium hover:opacity-60 transition-opacity"
+            className="text-sm font-medium text-white hover:opacity-60 transition-opacity"
           >
             Back to top ↑
           </button>

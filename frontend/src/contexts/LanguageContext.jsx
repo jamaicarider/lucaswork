@@ -24,43 +24,67 @@ export const translations = {
         {
           name: 'Champion Horse',
           description: 'Clothing brand with complete brand identity, e-commerce website, and original illustrations. Western-inspired streetwear aesthetic.',
-          image: 'https://images.unsplash.com/photo-1678721938524-1a3ee398de2a',
+          images: [
+            'https://drive.google.com/thumbnail?id=1d0rK8U1cBq5gbOc8D_PiEUlECH--_iqt&sz=w2000',
+            'https://drive.google.com/thumbnail?id=1m5HnKjH_A55MZrkYV06evaOXQW0VGN_J&sz=w2000',
+            'https://drive.google.com/thumbnail?id=1c_auwrOYCXWFQreXh5SBAu1TZ7xm6E9z&sz=w2000',
+            'https://drive.google.com/thumbnail?id=1KVK5eYz6aMIi1PmqnIce9aNZfMU74sCQ&sz=w2000'
+          ],
           link: 'https://championhorse.com.br',
           year: '2024 — Present'
         },
         {
           name: 'Trama',
           description: 'Premium knitwear brand specializing in timeless, exclusive pieces. Led creative direction for product and packaging design.',
-          image: 'https://images.unsplash.com/photo-1705201968175-6d9b2ecf23c0',
+          images: [
+            'https://drive.google.com/thumbnail?id=1lczEb5QFA1KNSANsq8ajeaALpjo37Ch4&sz=w2000',
+            'https://drive.google.com/thumbnail?id=17jqeH58KKgqoaX5ldDhHLkENjOhKy-kU&sz=w2000',
+            'https://drive.google.com/thumbnail?id=1BXeZH_POeGmjFbZfdBghrb1k5yjNEzUv&sz=w2000'
+          ],
           link: 'https://tramabr.com.br',
           year: '2023'
         },
         {
           name: 'Beatnik Sons',
           description: 'High-end leather goods brand. Designed and developed web interfaces, created digital campaigns and brand assets.',
-          image: 'https://images.unsplash.com/photo-1622560480605-d83c853bc5c3',
+          images: [
+            'https://drive.google.com/thumbnail?id=1x1GvbWrdOUXzzfsTYlvAFNLyqdzcTAGf&sz=w2000',
+            'https://drive.google.com/thumbnail?id=1tS4EdbbqEyRsZOZxVAy2qmBF5nxsZuDL&sz=w2000',
+            'https://drive.google.com/thumbnail?id=1qw1vCACyCqDSwD_T-CwiyIQHODy1pSfq&sz=w2000',
+            'https://drive.google.com/thumbnail?id=1UF-EvgXQzuFoynBB10H95hIkFvYmwdoD&sz=w2000',
+            'https://drive.google.com/thumbnail?id=1loM4yWOCEwBNdkF1qEO-YGkPgGEki7Fg&sz=w2000',
+            'https://drive.google.com/thumbnail?id=1ZhMc-IPQUdQscbNUb-hK8E2UWTShxaYy&sz=w2000'
+          ],
           link: 'https://beatniksons.com.br',
           year: '2022 — 2023'
         },
         {
           name: 'Jovem Dionísio',
           description: 'Visual identity and artistic direction for the band\'s debut LP. Developed concept storytelling and album artwork.',
-          image: 'https://images.unsplash.com/photo-1512608121467-72931bf816c0',
+          images: [
+            'https://drive.google.com/thumbnail?id=1Xg8jtt8esnxUK852A-g0jKyTCH4MvBV2&sz=w2000',
+            'https://drive.google.com/thumbnail?id=1y2Rjt8kjfb8AMtQNOltBKI7daaFq5yz7&sz=w2000',
+            'https://drive.google.com/thumbnail?id=1otywUva9tCUGw2EW2Y9tX2SrTT9sXaF3&sz=w2000'
+          ],
           link: '#',
           year: '2024'
         },
         {
           name: 'WPN Agency',
           description: 'Creative campaigns for global brands including Kibon and Ben & Jerry\'s. Art direction and performance-driven design.',
-          image: 'https://images.unsplash.com/photo-1726594699522-d7c2f5459f52',
+          images: [
+            'https://drive.google.com/thumbnail?id=1bNxKn1o6uLXlMdXNoY_Ts7r-6EpBEt_d&sz=w2000',
+            'https://drive.google.com/thumbnail?id=1bMENXsW_gAnTvRxvmAe0Mh78kTJRHRTm&sz=w2000',
+            'https://drive.google.com/thumbnail?id=1B22k4bMvdxDHqca-V3eWns5lahUEvR7K&sz=w2000'
+          ],
           link: '#',
           year: '2022 — 2023'
         }
       ]
     },
     footer: {
-      email: 'hello@lucas.studio',
-      rights: '© 2025 Lucas Studio. All rights reserved.'
+      email: 'graficolucascontato@gmail.com',
+      rights: '© 2025 Lucas. All rights reserved.'
     }
   },
   pt: {
@@ -84,43 +108,67 @@ export const translations = {
         {
           name: 'Champion Horse',
           description: 'Marca de roupas com identidade de marca completa, site e-commerce e ilustrações originais. Estética streetwear inspirada no western.',
-          image: 'https://images.unsplash.com/photo-1678721938524-1a3ee398de2a',
+          images: [
+            'https://drive.google.com/thumbnail?id=1d0rK8U1cBq5gbOc8D_PiEUlECH--_iqt&sz=w2000',
+            'https://drive.google.com/thumbnail?id=1m5HnKjH_A55MZrkYV06evaOXQW0VGN_J&sz=w2000',
+            'https://drive.google.com/thumbnail?id=1c_auwrOYCXWFQreXh5SBAu1TZ7xm6E9z&sz=w2000',
+            'https://drive.google.com/thumbnail?id=1KVK5eYz6aMIi1PmqnIce9aNZfMU74sCQ&sz=w2000'
+          ],
           link: 'https://championhorse.com.br',
           year: '2024 — Presente'
         },
         {
           name: 'Trama',
           description: 'Marca premium de tricô especializada em peças atemporais e exclusivas. Liderei direção criativa para produto e embalagem.',
-          image: 'https://images.unsplash.com/photo-1705201968175-6d9b2ecf23c0',
+          images: [
+            'https://drive.google.com/thumbnail?id=1lczEb5QFA1KNSANsq8ajeaALpjo37Ch4&sz=w2000',
+            'https://drive.google.com/thumbnail?id=17jqeH58KKgqoaX5ldDhHLkENjOhKy-kU&sz=w2000',
+            'https://drive.google.com/thumbnail?id=1BXeZH_POeGmjFbZfdBghrb1k5yjNEzUv&sz=w2000'
+          ],
           link: 'https://tramabr.com.br',
           year: '2023'
         },
         {
           name: 'Beatnik Sons',
           description: 'Marca high-end de artigos em couro. Projetei e desenvolvi interfaces web, criei campanhas digitais e assets de marca.',
-          image: 'https://images.unsplash.com/photo-1622560480605-d83c853bc5c3',
+          images: [
+            'https://drive.google.com/thumbnail?id=1x1GvbWrdOUXzzfsTYlvAFNLyqdzcTAGf&sz=w2000',
+            'https://drive.google.com/thumbnail?id=1tS4EdbbqEyRsZOZxVAy2qmBF5nxsZuDL&sz=w2000',
+            'https://drive.google.com/thumbnail?id=1qw1vCACyCqDSwD_T-CwiyIQHODy1pSfq&sz=w2000',
+            'https://drive.google.com/thumbnail?id=1UF-EvgXQzuFoynBB10H95hIkFvYmwdoD&sz=w2000',
+            'https://drive.google.com/thumbnail?id=1loM4yWOCEwBNdkF1qEO-YGkPgGEki7Fg&sz=w2000',
+            'https://drive.google.com/thumbnail?id=1ZhMc-IPQUdQscbNUb-hK8E2UWTShxaYy&sz=w2000'
+          ],
           link: 'https://beatniksons.com.br',
           year: '2022 — 2023'
         },
         {
           name: 'Jovem Dionísio',
           description: 'Identidade visual e direção artística para o LP de estreia da banda. Desenvolvi narrativa conceitual e arte do álbum.',
-          image: 'https://images.unsplash.com/photo-1512608121467-72931bf816c0',
+          images: [
+            'https://drive.google.com/thumbnail?id=1Xg8jtt8esnxUK852A-g0jKyTCH4MvBV2&sz=w2000',
+            'https://drive.google.com/thumbnail?id=1y2Rjt8kjfb8AMtQNOltBKI7daaFq5yz7&sz=w2000',
+            'https://drive.google.com/thumbnail?id=1otywUva9tCUGw2EW2Y9tX2SrTT9sXaF3&sz=w2000'
+          ],
           link: '#',
           year: '2024'
         },
         {
           name: 'WPN Agency',
           description: 'Campanhas criativas para marcas globais incluindo Kibon e Ben & Jerry\'s. Direção de arte e design orientado por performance.',
-          image: 'https://images.unsplash.com/photo-1726594699522-d7c2f5459f52',
+          images: [
+            'https://drive.google.com/thumbnail?id=1bNxKn1o6uLXlMdXNoY_Ts7r-6EpBEt_d&sz=w2000',
+            'https://drive.google.com/thumbnail?id=1bMENXsW_gAnTvRxvmAe0Mh78kTJRHRTm&sz=w2000',
+            'https://drive.google.com/thumbnail?id=1B22k4bMvdxDHqca-V3eWns5lahUEvR7K&sz=w2000'
+          ],
           link: '#',
           year: '2022 — 2023'
         }
       ]
     },
     footer: {
-      email: 'ola@lucas.studio',
-      rights: '© 2025 Lucas Studio. Todos os direitos reservados.'
+      email: 'graficolucascontato@gmail.com',
+      rights: '© 2025 Lucas. Todos os direitos reservados.'
     }
   }
 };

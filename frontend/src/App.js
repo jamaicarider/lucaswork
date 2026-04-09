@@ -12,7 +12,7 @@ function App() {
   return (
     <BrowserRouter>
       <LanguageProvider>
-        <div className="App bg-white text-black">
+        <div className="App bg-black text-white">
           <Header />
           <main>
             <Hero />
